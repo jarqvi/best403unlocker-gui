@@ -9,7 +9,7 @@
 const static std::string DEFAULT_DNS_LIST[] = {
     "178.22.122.100", "185.51.200.2",  "78.157.42.100", "78.157.42.101",
     "10.202.10.202",  "10.202.10.102", "185.55.226.26", "185.55.225.25",
-    "10.202.10.10",   "10.202.10.11"};
+    "185.55.224.24", "10.202.10.10",   "10.202.10.11"};
 
 const static std::string DEFAULT_DOWNLOAD_URL =
     "https://packages.gitlab.com/gitlab/gitlab-ce/packages/el/7/"
